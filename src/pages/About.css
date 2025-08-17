@@ -1,0 +1,247 @@
+.about-container {
+  padding: 60px 30px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f9fafb;
+}
+
+/* Hero Section */
+.about-hero {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #00203f, #1c2541);
+  color: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.about-hero h1 {
+  font-size: 3.2rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.about-hero p {
+  font-size: 1.4rem;
+  color: #e2e2e2;
+}
+
+/* Common Section Styles */
+.about-mission,
+.about-highlights,
+.about-cta,
+.about-expansion,
+.about-journey,
+.about-whyus,
+.about-trust,
+.about-team,
+.about-testimonials,
+.about-restrictions {
+  margin-bottom: 70px;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.about-mission h2,
+.about-highlights h2,
+.about-cta h2,
+.about-expansion h2,
+.about-journey h2,
+.about-whyus h2,
+.about-trust h2,
+.about-team h2,
+.about-testimonials h2,
+.about-restrictions h2 {
+  font-size: 2.4rem;
+  margin-bottom: 24px;
+  color: #003049;
+  font-weight: 700;
+  position: relative;
+}
+
+.about-mission h2::after,
+.about-highlights h2::after,
+.about-cta h2::after,
+.about-expansion h2::after,
+.about-journey h2::after,
+.about-whyus h2::after,
+.about-trust h2::after,
+.about-team h2::after,
+.about-testimonials h2::after,
+.about-restrictions h2::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  margin: 8px auto 0;
+  background-color: #ff9f1c;
+  border-radius: 2px;
+}
+
+.about-mission p,
+.about-cta p,
+.about-expansion p,
+.about-journey p,
+.about-trust p,
+.about-team p,
+.about-whyus ul,
+.about-testimonials blockquote {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Highlight Grid */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+  padding: 0 10px;
+}
+
+.highlight-box {
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.highlight-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+}
+
+.highlight-box h3 {
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+  color: #1c2541;
+}
+
+.highlight-box p {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* CTA Section */
+.about-cta {
+  background-color: #ff9f1c;
+  padding: 3.5rem 1rem;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.explore-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: white;
+  color: #003049;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #003049;
+  color: #fff;
+}
+
+/* Restrictions */
+.about-restrictions {
+  background-color: #fff4f4;
+  padding: 2.5rem 1.5rem;
+  border-radius: 14px;
+  border-left: 6px solid #d62828;
+}
+
+.about-restrictions h2 {
+  color: #b00020;
+}
+
+.about-restrictions ul {
+  list-style: none;
+  padding-left: 0;
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-restrictions li::before {
+  content: "🚫 ";
+  margin-right: 8px;
+}
+
+.about-restrictions li {
+  margin-bottom: 0.8rem;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+/* Testimonials */
+.about-testimonials blockquote {
+  font-style: italic;
+  margin: 20px auto;
+  padding: 20px 30px;
+  border-left: 5px solid #ff9f1c;
+  background-color: #f8f8f8;
+  max-width: 700px;
+  color: #444;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* Why Us */
+.about-whyus ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.about-whyus li {
+  margin: 0.5rem 0;
+  font-size: 1.05rem;
+  color: #222;
+}
+
+.about-whyus li::before {
+  content: '✅ ';
+  color: #2d6a4f;
+  margin-right: 8px;
+}
+
+/* Responsive Heading Font Size */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2.2rem;
+  }
+  .about-hero p {
+    font-size: 1.1rem;
+  }
+
+  .about-mission h2,
+  .about-highlights h2,
+  .about-cta h2,
+  .about-expansion h2,
+  .about-journey h2,
+  .about-whyus h2,
+  .about-trust h2,
+  .about-team h2,
+  .about-testimonials h2,
+  .about-restrictions h2 {
+    font-size: 1.8rem;
+  }
+}
