@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/bawa-jeeps/static/css/main.7ba92a2f.css",
+    "main.js": "/bawa-jeeps/static/js/main.d84f17a8.js",
+    "static/js/453.a3c1d153.chunk.js": "/bawa-jeeps/static/js/453.a3c1d153.chunk.js",
+    "static/media/jeep2.jpg": "/bawa-jeeps/static/media/jeep2.616aa5854af72817be3f.jpg",
+    "static/media/compass.jpg": "/bawa-jeeps/static/media/compass.aa5a81e2d0e168a08843.jpg",
+    "static/media/manali.jpg": "/bawa-jeeps/static/media/manali.aefe5de82a8f6db7ede9.jpg",
+    "static/media/creta.jpg": "/bawa-jeeps/static/media/creta.d49be701ea6952e33438.jpg",
+    "static/media/jeep3.jpg": "/bawa-jeeps/static/media/jeep3.694d9466ecaf4d671433.jpg",
+    "static/media/banner.jpg": "/bawa-jeeps/static/media/banner.467d92636d8244b3661f.jpg",
+    "static/media/fortuner.jpg": "/bawa-jeeps/static/media/fortuner.e23ea012ab70d527b9e8.jpg",
+    "static/media/isuzu.jpg": "/bawa-jeeps/static/media/isuzu.5259acfd0d1113c56760.jpg",
+    "static/media/bawa-jeep-logo.jpg": "/bawa-jeeps/static/media/bawa-jeep-logo.1565f5fed2ac0332b696.jpg",
+    "static/media/scorpio.jpg": "/bawa-jeeps/static/media/scorpio.6f31553bb35b82feebba.jpg",
+    "static/media/dalhousie.jpg": "/bawa-jeeps/static/media/dalhousie.4b1b50d1cb9aec58daf3.jpg",
+    "static/media/hector.jpg": "/bawa-jeeps/static/media/hector.88c77dce6e9026d09fce.jpg",
+    "static/media/gurkha.jpg": "/bawa-jeeps/static/media/gurkha.eabcd69d385f57a071b6.jpg",
+    "static/media/shimla.jpg": "/bawa-jeeps/static/media/shimla.99426194f7988f1ef62b.jpg",
+    "static/media/jeep1.jpg": "/bawa-jeeps/static/media/jeep1.bae05e6cb173f2c9c42d.jpg",
+    "static/media/safari.jpg": "/bawa-jeeps/static/media/safari.af951ac3b15a7555c8f3.jpg",
+    "static/media/thar.jpg": "/bawa-jeeps/static/media/thar.794ba5b92bcbdeb71033.jpg",
+    "static/media/seltos.jpg": "/bawa-jeeps/static/media/seltos.96348f028c6837702a8f.jpg",
+    "index.html": "/bawa-jeeps/index.html",
+    "main.7ba92a2f.css.map": "/bawa-jeeps/static/css/main.7ba92a2f.css.map",
+    "main.d84f17a8.js.map": "/bawa-jeeps/static/js/main.d84f17a8.js.map",
+    "453.a3c1d153.chunk.js.map": "/bawa-jeeps/static/js/453.a3c1d153.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7ba92a2f.css",
+    "static/js/main.d84f17a8.js"
+  ]
+}
